@@ -78,4 +78,4 @@ src/
 **Yael Aguilar**
 
 - [GitHub](https://github.com/Y4E1-png)
-- [LinkedIn](https://www.linkedin.com/in/dyael-aguilar)
+- [LinkedIn](https://www.linkedin.com/in/yael-aguilar-developer/)
